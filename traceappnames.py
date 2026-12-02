@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 '''
 @author: Winter Snowfall
-@version: 2.14
-@date: 14/11/2026
+@version: 2.15
+@date: 30/11/2026
 '''
 
 import os
@@ -279,6 +279,7 @@ class TraceAppNames:
         'DDozen2':                                         ('Deadly Dozen: Pacific Theater', None, 'D3D7'),
         'Dead Space':                                      (None, None, 'D3D9'),
         'Dead Synchronicity':                              ('Dead Synchronicity: Tomorrow Comes Today', None, 'D3D9'),
+        'DeadAge2':                                        ('Dead Age 2', None, 'D3D11'),
         'DEADline':                                        ('Breach & Clear: Deadline', None, 'D3D9'),
         'deadlock':                                        ('Deadlock', None, 'D3D11'),
         'Death and Taxes':                                 (None, None, 'D3D11'),
@@ -423,6 +424,7 @@ class TraceAppNames:
         'Fahrenheit':                                      (None, None, 'D3D9'),
         'Fahrenheit_':                                     ('Fahrenheit: Indigo Prophecy Remastered', None, 'D3D9'),
         'falcon4':                                         ('Falcon 4.0', None, 'D3D5'),
+        'falcon4_':                                        ('Falcon 4.0', None, 'Glide2x'),
         'fallen':                                          ('Urban Chaos', None, 'D3D6'),
         'FallenEnchantress':                               ('Fallen Enchantress', None, 'D3D9'),
         'Fallout3':                                        ('Fallout 3', None, 'D3D9'),
@@ -453,6 +455,7 @@ class TraceAppNames:
         'fifa2003':                                        ('FIFA Football 2003', None, 'D3D8'),
         'fifa2005':                                        ('FIFA Football 2005', None, 'D3D8'),
         'fifa99':                                          ('FIFA 99', None, 'D3D5'),
+        'fifa99_':                                         ('FIFA 99', None, 'Glide2x'),
         'Firewatch':                                       (None, None, 'D3D11'),
         'Flashback':                                       ('Flashback', None, 'D3D11'),
         'FLASHOUT2':                                       ('Flashout 2', None, 'D3D9'),
@@ -461,6 +464,7 @@ class TraceAppNames:
         'flatout':                                         ('FlatOut', None, 'D3D9'),
         'forces':                                          ('Incoming Forces', None, 'D3D8'),
         'ForsakenHW':                                      ('Forsaken', None, 'D3D3'),
+        'FortniteClient-Win64-Shipping':                   ('Fortnite', None, 'D3D11'),
         'FortunesRun':                                     ('Fortune\'s Run', None, 'D3D11'),
         'Freedom':                                         ('Freedom Fighters', None, 'D3D8'),
         'freelancer':                                      ('Freelancer', None, 'D3D8'),
@@ -694,6 +698,7 @@ class TraceAppNames:
         'kult':                                            ('Heretic Kingdoms: The Inquisition', None, 'D3D9'),
         'Lancer':                                          ('StarLancer', None, 'D3D7'),
         'Launcher':                                        ('Full Spectrum Warrior', None, 'D3D9'),
+        'LC1':                                             ('Lara Croft and the Guardian of Light', None, 'D3D9'),
         'LegendaryHeroes':                                 ('Fallen Enchantress: Legendary Heroes', None, 'D3D9'),
         'legendofkay':                                     ('Legend of Kay Anniversary', None, 'D3D11'),
         'Legion':                                          (None, None, 'D3D7'),
@@ -781,6 +786,7 @@ class TraceAppNames:
         'MetroExodus':                                     ('Metro Exodus', None, 'D3D11'),
         'MFatigue':                                        ('Metal Fatigue', None, 'D3D6'),
         'MFatigue_':                                       ('Metal Fatigue', None, 'Glide2x'),
+        'mgs2_sse':                                        ('Metal Gear Solid 2: Substance', None, 'D3D8'),
         'mgsi':                                            ('Metal Gear Solid: Integral', None, 'D3D7'),
         'midtown':                                         ('Midtown Madness', None, 'D3D6'),
         'Midtown2':                                        ('Midtown Madness 2', None, 'D3D7'),
@@ -952,6 +958,7 @@ class TraceAppNames:
         'ProjectAriath-Win64-Shipping':                    ('Monomyth', None, 'D3D11'),
         'ProjectWingman-Win64-Shipping':                   ('Project Wingman', None, 'D3D11'),
         'prophecy':                                        ('Wing Commander: Prophecy', None, 'D3D5'),
+        'prophecy_':                                       ('Wing Commander: Prophecy', None, 'Glide2x'),
         'PsiOps':                                          ('Psi-Ops: The Mindgate Conspiracy', None, 'D3D9'),
         'Psychonauts':                                     (None, None, 'D3D9'),
         'Pure Pinball 2.0 REDUX':                          ('Pure Pinball 2.0 Redux', None, 'D3D8'),
@@ -1021,6 +1028,7 @@ class TraceAppNames:
         'rlr_3dfx':                                        ('Redline Racer', None, 'Glide2x'),
         'rlr_d3d':                                         ('Redline Racer', None, 'D3D5'),
         'Rogue Squadron':                                  ('Star Wars: Rogue Squadron 3D', None, 'D3D6'),
+        'Rogue Squadron_':                                 ('Star Wars: Rogue Squadron 3D', None, 'Glide2x'),
         'RogueTrooper':                                    ('Rogue Trooper', None, 'D3D9'),
         'Rollcage':                                        (None, None, 'D3D5'),
         'ROLLERDROME':                                     ('Rollerdrome', None, 'D3D11'),
@@ -1145,6 +1153,7 @@ class TraceAppNames:
         'Soulstorm':                                       ('Warhammer 40,000: Dawn of War: Soulstorm', None, 'D3D9'),
         'SouthOfTheCircle':                                ('South of the Circle', None, 'D3D11'),
         'space':                                           ('Tachyon: The Fringe', None, 'D3D6'),
+        'space_':                                          ('Tachyon: The Fringe', None, 'Glide2x'),
         'SpaceHulkGame-Win64-Shipping':                    ('Space Hulk: Deathwing', None, 'D3D11'),
         'SpaceMarine':                                     ('Warhammer 40,000: Space Marine', None, 'D3D9'),
         'SpazGame':                                        ('Space Pirates and Zombies', None, 'D3D7'),
@@ -1174,6 +1183,7 @@ class TraceAppNames:
         'START':                                           ('Age of Pirates 2: City of Abandoned Ships', None, 'D3D8'), #aka Sea Dogs: City of Abandoned Ships
         'Star Wolves 2':                                   (None, None, 'D3D9'),
         'Starfleet':                                       ('Star Trek: Starfleet Command', None, 'D3D6'),
+        'Starsiege':                                       (None, None, 'Glide2x'),
         'startopia':                                       ('Startopia', None, 'D3D7'),
         'StarWraith2':                                     ('Star Wraith 2', None, 'D3D7'),
         'StarWolves':                                      ('Star Wolves', None, 'D3D9'),
@@ -1193,6 +1203,7 @@ class TraceAppNames:
         'SUDEKI':                                          ('Sudeki', None, 'D3D9'),
         'SufferingTTB':                                    ('The Suffering: Ties That Bind', None, 'D3D9'),
         'Sum':                                             ('Summoner', None, 'D3D7'),
+        'Sum_':                                            ('Summoner', None, 'Glide2x'),
         'Sunless Sea':                                     (None, None, 'D3D11'),
         'SuperMeatBoy':                                    ('Super Meat Boy', None, 'D3D9'),
         'SupremeCommander':                                ('Supreme Commander', None, 'D3D9'),
@@ -1327,6 +1338,8 @@ class TraceAppNames:
         'UruExplorer':                                     ('Uru: Ages Beyond Myst', None, 'D3D8'),
         'UT2003':                                          ('Unreal Tournament 2003', None, 'D3D8'),
         'UT2004':                                          ('Unreal Tournament 2004', None, 'D3D8'),
+        'Valfaris':                                        (None, None, 'D3D11'),
+        'Valfaris Mecha Therion':                          ('Valfaris: Mecha Therion', None, 'D3D11'), # No PCGW page yet
         'VambraceColdSoul':                                ('Vambrace: Cold Soul', None, 'D3D11'),
         'Vampire':                                         ('Vampire: The Masquerade - Bloodlines', None, 'D3D9'),
         'Vampire_':                                        ('Vampire: The Masquerade - Redemption', None, 'D3D7'),
@@ -1359,6 +1372,7 @@ class TraceAppNames:
         'Warhammer':                                       ('Warhammer: Mark of Chaos', None, 'D3D9'),
         'WarhammerQuest':                                  ('Warhammer Quest', None, 'D3D9'),
         'warhogs_':                                        ('Hogs of War', None, 'D3D7'),
+        'Warlords4':                                       ('Warlords IV: Heroes of Etheria', None, 'D3D9'),
         'Warrior_Kings_Battles':                           ('Warrior Kings: Battles', None, 'D3D8'),
         'warrior_kings':                                   ('Warrior Kings', None, 'D3D8'),
         'WA':                                              ('Worms Armageddon', None, 'D3D9'),
@@ -1377,6 +1391,7 @@ class TraceAppNames:
         'witcher':                                         ('The Witcher', None, 'D3D9'),
         'witness64_d3d11':                                 ('The Witness', None, 'D3D11'),
         'Wiz8':                                            ('Wizardry 8', None, 'D3D7'),
+        'Wiz8_':                                           ('Wizardry 8', None, 'Glide2x'),
         'WL2':                                             ('Wasteland 2', None, 'D3D11'), # Director's Cut
         'WL2_':                                            ('Wasteland 2', None, 'D3D9'), # Director's Cut
         'WMAIN':                                           ('Star Wars: Episode I - The Phantom Menace', None, 'D3D6'),

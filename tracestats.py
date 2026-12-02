@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 '''
 @author: Winter Snowfall
-@version: 2.14
-@date: 14/11/2026
+@version: 2.15
+@date: 30/11/2026
 '''
 
 import os
@@ -2050,7 +2050,7 @@ class TraceStats:
 
                                     for blend_state in blend_states:
                                         blend_state_stripped = blend_state.strip()
-                                        existing_value = self.stats_dictionaries[STATS_BLEND_STATES](blend_state_stripped, 0)
+                                        existing_value = self.stats_dictionaries[STATS_BLEND_STATES].get(blend_state_stripped, 0)
                                         self.stats_dictionaries[STATS_BLEND_STATES][blend_state_stripped] = existing_value + 1
 
                             elif (VERTEX_SHADER_CALL in call or PIXEL_SHADER_CALL in call or
